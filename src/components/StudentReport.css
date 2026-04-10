@@ -1,0 +1,264 @@
+.student-report-page {
+  padding-bottom: 2rem;
+}
+
+.report-config-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.report-config-card .card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 1rem;
+}
+
+.report-config-card h2 {
+  font-size: 1.25rem;
+  color: var(--color-text-main);
+  font-weight: 700;
+}
+
+.filters-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+@media (max-width: 600px) {
+  .filters-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.filter-group select,
+.filter-group .date-input {
+  padding: 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  background-color: var(--color-background);
+  color: var(--color-text-main);
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+
+.filter-group select:focus,
+.filter-group .date-input:focus {
+  border-color: var(--color-primary);
+}
+
+.report-results {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.download-btn {
+  align-self: flex-end;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background-color: var(--color-primary);
+  color: white;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.download-btn:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.printable-area {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  color: #333;
+}
+
+.print-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #eee;
+}
+
+.print-header h2 {
+  font-size: 1.75rem;
+  color: var(--color-primary-dark);
+  margin-bottom: 8px;
+}
+
+.print-header p {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.class-table-wrapper {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.class-report-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.class-report-table th,
+.class-report-table td {
+  padding: 12px 10px;
+  border: 1px solid #ddd;
+}
+
+.class-report-table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #444;
+  white-space: nowrap;
+}
+
+.center-col {
+  text-align: center;
+}
+
+.class-report-table th.center-col {
+  text-align: center;
+}
+
+.class-report-table tr:hover {
+  background-color: #fcfcfc;
+}
+
+.success-text {
+  color: var(--color-success-dark);
+}
+
+.danger-text {
+  color: var(--color-danger-dark);
+}
+
+.warning-col {
+  background-color: rgba(245, 158, 11, 0.05);
+}
+
+.danger-col {
+  background-color: rgba(239, 68, 68, 0.05);
+}
+
+.warning-badge {
+  display: inline-block;
+  background-color: #fef3c7;
+  color: #d97706;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.danger-badge {
+  display: inline-block;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.loading-state {
+  text-align: center;
+  padding: 3rem;
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  
+  .printable-area, .printable-area * {
+    visibility: visible;
+  }
+  
+  .printable-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .class-report-table th {
+    background-color: #f8f9fa !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .class-report-table thead {
+    display: table-header-group;
+  }
+  
+  .class-report-table tr {
+    page-break-inside: avoid;
+  }
+
+  .warning-col {
+    background-color: rgba(245, 158, 11, 0.05) !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .danger-col {
+    background-color: rgba(239, 68, 68, 0.05) !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .warning-badge {
+    background-color: #fef3c7 !important;
+    color: #d97706 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .danger-badge {
+    background-color: #fee2e2 !important;
+    color: #b91c1c !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+}

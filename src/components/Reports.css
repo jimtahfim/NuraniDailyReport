@@ -1,0 +1,229 @@
+.reports-page {
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+}
+
+.date-selector-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.selector-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 1rem;
+}
+
+.selector-header h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text-main);
+}
+
+.primary-text {
+  color: var(--color-primary);
+}
+
+.select-wrapper select {
+  width: 100%;
+  max-width: 300px;
+  padding: 12px;
+  border: 1px solid var(--color-primary-light);
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--color-primary-dark);
+  background-color: var(--color-primary-light);
+  outline: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.metric-box {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metric-box.success-bg {
+  background-color: var(--color-success-light);
+  border-color: var(--color-success);
+}
+
+.metric-box.danger-bg {
+  background-color: var(--color-danger-light);
+  border-color: var(--color-danger);
+}
+
+.metric-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.metric-box.success-bg .metric-label { color: var(--color-success-dark); }
+.metric-box.danger-bg .metric-label { color: var(--color-danger-dark); }
+
+.metric-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-text-main);
+}
+
+.metric-box.success-bg .metric-value { color: var(--color-success-dark); }
+.metric-box.danger-bg .metric-value { color: var(--color-danger-dark); }
+
+.trackers-overview {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.trackers-overview h3 {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.tracker-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.t-stat {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.t-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-warning);
+}
+
+.t-label {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.section-subtitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-text-main);
+  margin-bottom: 1rem;
+}
+
+.class-reports {
+  margin-bottom: 2rem;
+}
+
+.report-class-row {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.rc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.rc-header h4 {
+  font-size: 1.1rem;
+  color: var(--color-primary-dark);
+}
+
+.rc-percent {
+  font-weight: 700;
+  color: var(--color-success-dark);
+  background: var(--color-success-light);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  font-size: 0.85rem;
+}
+
+.rc-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.rc-details span {
+  background-color: var(--color-background);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.export-actions {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+}
+
+.btn-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.export-btn {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  color: white;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: opacity 0.2s;
+}
+
+.export-btn:hover {
+  opacity: 0.9;
+}
+
+.export-btn.json {
+  background-color: #4f46e5;
+}
+
+.export-btn.csv {
+  background-color: #16a34a;
+}
